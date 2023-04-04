@@ -9,6 +9,7 @@
 
 - Yes - implemented and working
 - No  - not supported by hardware
+- TBD - possibly supported by RTC but not implemented any known adapter cards
 - N/I - possibly supported, not yet implemented
 
 \* Alarms are supported on MM58167, however unavailable due to the need to use RAM registers for year storage
