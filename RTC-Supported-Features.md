@@ -4,12 +4,12 @@
 | ---      |:---       | :---------    | :---------    |
 | MM58167  | No        | No <sup>*</sup> | No            |
 | DS12x85  | Yes       | N/I           | N/I           |
-| RP5C15   | Yes       | TBD           | N/I           |
-| MSM5832  | Yes       | No            | N/I           |
+| RP5C15   | Yes       | N/I           | N/I           |
+| MSM5832  | Yes       | N/S           | N/I           |
 
 - Yes - implemented and working
 - No  - not supported by hardware
-- TBD - possibly supported by RTC but not implemented any known adapter cards
+- N/S - possibly supported by RTC but not implemented any known adapter cards
 - N/I - possibly supported, not yet implemented
 
 \* Alarms are supported on MM58167, however unavailable due to the need to use RAM registers for year storage
