@@ -1,8 +1,8 @@
 ### Supported features by RTC
 
 | RTC      | Leap Year | INT 1Ah Alarm | INT 15h Wait  |
-| ---      |:---       | :---------    | :---------    |
-| MM58167  | No        | No <sup>*</sup> | No            |
+| :---     | :---:     | :---------:   | :---------:   |
+| MM58167  | No        | No <sup>*</sup> | No          |
 | DS12x85  | Yes       | N/I           | N/I           |
 | RP5C15   | Yes       | N/I           | N/I           |
 | MSM5832  | Yes       | N/S           | N/I           |
