@@ -8,7 +8,7 @@
 | MSM5832  | Yes       | N/S           | N/I           |
 
 - Yes - implemented and working
-- No  - not supported by hardware
+- No  - not supported by RTC IC
 - N/S - possibly supported by RTC but not implemented on any known adapter cards
 - N/I - possibly supported, not yet implemented
 
