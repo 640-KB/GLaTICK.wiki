@@ -5,7 +5,7 @@ An [issue](https://forum.vcfed.org/index.php?threads/discovered-rtc-bug-in-pc-do
 Possible workarounds are:
 
 1. Use the program for that RTC to set the clock initially. DOS 7 can read the clock correctly.
-2. Use any other version of PC or MS-DOS 3.3 or higher, or FreeDOS.
+2. Use any other version of PC or MS-DOS 3.3 or higher, or FreeDOS to set time or date.
 3. Use the patched version of PC-DOS 7 that fixes the `AAD 16` issue: [VCFed thread link](https://forum.vcfed.org/index.php?threads/discovered-rtc-bug-in-pc-dos-2000-ibm-dos-7.1242785/page-2#post-1332953).
 
 
